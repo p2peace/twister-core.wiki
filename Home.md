@@ -10,7 +10,8 @@
 
 4. application areas
  * use cases right now could be:<br>
- ** e.g. make a copy + paste of the normal twister msgs to the fork, so we have a "reference system"
+ ** e.g. make a copy + paste of the normal twister msgs to the fork, so we have a "reference system"<br>
+ *** how? there are already 1.19 mio messages right now
 
 <br><br><br>
 below is from the original twister github wiki:
