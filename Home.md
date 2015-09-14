@@ -15,14 +15,17 @@
 3. roadmap
 <br><br>
 4. application areas
- * use cases right now could be:<br>
+ * use cases right now might be:<br>
  ** e.g. make a copy + paste of the normal twister msgs to the fork, so we have a "reference system"<br>
  *** how? there are already 1.19 mio messages right now<br>
  *** otoh: twistnik + twisterio do that already<br>
+ * ...
 <br><br>
 5. questions:
  * how/is/will there be compatibility to the "normal" twister ?
  * how much more resources (RAM, ...) will this fork use?
+ * why must it be i2p and not another technology? (considering size of chain a few years down the road), e.g. Merkle tree, ...
+ * ...
 
 <br><br><br>
 below is from the original twister github wiki:
