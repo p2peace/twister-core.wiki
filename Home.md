@@ -12,6 +12,8 @@
 2. project goals
  * see [https://github.com/p2peace/oliver-twister-core#readme](here)
 <br><br>
+3. roadmap
+<br><br>
 4. application areas
  * use cases right now could be:<br>
  ** e.g. make a copy + paste of the normal twister msgs to the fork, so we have a "reference system"<br>
