@@ -34,7 +34,7 @@
  * ...
 
 <br><br><br>
-below is from the original twister github wiki:
+below is from the original twister github wiki:<br><br>
 **Community wiki is available here [wiki.twister.net.co](http://wiki.twister.net.co/)**
 
 1. [TODO](https://github.com/miguelfreitas/twister-core/wiki/TODO)
