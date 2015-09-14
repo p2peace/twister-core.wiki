@@ -2,16 +2,23 @@
 2. Project goals
 3. Roadmap
 4. Some application areas
+5. Questions
 
 <br>
 
 1. Why is this fork needed ?
  * some background info [https://groups.google.com/forum/#!topic/twister-users/KtuUE3uN6Ik](here)
 
+2. project goals
+ * see [https://github.com/p2peace/oliver-twister-core#readme](here)
+
 4. application areas
  * use cases right now could be:<br>
  ** e.g. make a copy + paste of the normal twister msgs to the fork, so we have a "reference system"<br>
  *** how? there are already 1.19 mio messages right now
+
+5. questions:
+ * how/is/will there be compatibility to the "normal" twister ?
 
 <br><br><br>
 below is from the original twister github wiki:
