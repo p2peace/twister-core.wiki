@@ -30,6 +30,7 @@
  * how/is/will there be compatibility to the "normal" twister ?
  * how much more resources (RAM, ...) will this fork use?
  * why must it be i2p and not another technology? (considering size of chain a few years down the road), e.g. Merkle tree, ...
+ * will daemon API be compatible with reference client? e.g., allowing twister frontend apps to "just work"
  * ...
 
 <br><br><br>
