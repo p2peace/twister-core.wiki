@@ -2,7 +2,8 @@
 2. Project goals
 3. Roadmap
 4. Some application areas
-5. Questions
+5. i2p related
+6. Questions
 
 <br>
 
@@ -21,7 +22,11 @@
  *** otoh: twistnik + twisterio do that already<br>
  * ...
 <br><br>
-5. questions:
+5. i2p related:
+ * todo: getting libtorrent to work with i2p, libtorrent upstream is working on that now.
+ * [C++ i2p router](https://github.com/EinMByte/i2pd)
+<br><br>
+6. questions:
  * how/is/will there be compatibility to the "normal" twister ?
  * how much more resources (RAM, ...) will this fork use?
  * why must it be i2p and not another technology? (considering size of chain a few years down the road), e.g. Merkle tree, ...
