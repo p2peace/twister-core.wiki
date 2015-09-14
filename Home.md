@@ -31,6 +31,7 @@
  * how much more resources (RAM, ...) will this fork use?
  * why must it be i2p and not another technology? (considering size of chain a few years down the road), e.g. Merkle tree, ...
  * will daemon API be compatible with reference client? e.g., allowing twister frontend apps to "just work"
+ * can the new structure ideally be so that - future - forks can easily change to another *chain?
  * ...
 
 <br><br><br>
