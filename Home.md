@@ -7,10 +7,10 @@
 <br>
 
 1. Why is this fork needed ?
- * some background info [https://groups.google.com/forum/#!topic/twister-users/KtuUE3uN6Ik](here)
+ * some background info [here](https://groups.google.com/forum/#!topic/twister-users/KtuUE3uN6Ik)
 <br><br>
 2. project goals
- * see [https://github.com/p2peace/oliver-twister-core#readme](here)
+ * see [here](https://github.com/p2peace/oliver-twister-core#readme)
 <br><br>
 3. roadmap
 <br><br>
