@@ -17,8 +17,8 @@
 4. application areas
  * use cases right now could be:<br>
  ** e.g. make a copy + paste of the normal twister msgs to the fork, so we have a "reference system"<br>
- *** how? there are already 1.19 mio messages right now
- *** otoh: twistnik + twisterio do that already
+ *** how? there are already 1.19 mio messages right now<br>
+ *** otoh: twistnik + twisterio do that already<br>
 <br><br>
 5. questions:
  * how/is/will there be compatibility to the "normal" twister ?
